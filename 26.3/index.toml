@@ -26,7 +26,7 @@ hash = "ad3030166061b89aecf693b205e61f329ea21b213dff80dacc9459f4db1b45ce"
 
 [[files]]
 file = "config/yosbr/config/iris.properties"
-hash = "f8ec3a4e420cba8b4453596811b81b470a7e307939403757a6de971623a47e09"
+hash = "a176e09e1d6566357873c4c46263ba19f3b0af769197a2dd31e616263adce295"
 
 [[files]]
 file = "config/yosbr/config/itemscroller.json"
@@ -89,7 +89,7 @@ file = "config/yosbr/options.txt"
 hash = "64f1664ef3f7edf7d6011f519a11e1329f8552ef0d64eb8200c63ce196ae3bc9"
 
 [[files]]
-file = "config/yosbr/shaderpacks/ComplementaryReimagined_r5.9.3.zip.txt"
+file = "config/yosbr/shaderpacks/ComplementaryReimagined_r5.10.zip.txt"
 hash = "58591d488b585d570bc245ef808435fe9d132c3b51f9484e77f9d02dd3fdb2d1"
 
 [[files]]
@@ -99,12 +99,12 @@ metafile = true
 
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
-hash = "e07c6a592ba844c3bd26e8ee73a21771dfa49396292ecca6eb77d48a17c0fb7d"
+hash = "21d83b437d13e672c12f4760320c0b487ab8fbc6bd5f5a4a051ef54a44ebea21"
 metafile = true
 
 [[files]]
 file = "mods/carpet-tis-addition.pw.toml"
-hash = "bd3ffcd50e5551be1222fc1d9981ff729fccbd20043e792b89e1b9c45dfeaacf"
+hash = "c8fcfb7195e8167cebe0875b01190f692c1b512095671c0d161fe8c4fd5b63fe"
 metafile = true
 
 [[files]]
@@ -114,7 +114,7 @@ metafile = true
 
 [[files]]
 file = "mods/chat-heads.pw.toml"
-hash = "7959f11cce0c14ffae150d4a3126b04b70b0af815d25453110d2a8408011e9cb"
+hash = "c63d433459a0757fccc916fc523050ab42cb2fe85990eefc9d8ed797376abdcb"
 metafile = true
 
 [[files]]
@@ -124,7 +124,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "2b9727522c90a979eb9671ad7c5421443d91391b0697d1772146e6bfa19cb3c1"
+hash = "14547eb6c0001ea7845955fecf7c0093c2a66ce838fb3e532096ebb28114d912"
 metafile = true
 
 [[files]]
@@ -144,22 +144,22 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "d00381d69d0dba1911229acbc2f89887026d72cc0270a27c94c1e7d06a61fd19"
+hash = "bff09426b22baae5b9aff4cbc028126731805cab1b5dbb7f0a7432ac64b9002c"
 metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "3d70571a3f55ab9d923addc371e87440286436b15141abf1ae780fa90dcbcf7d"
+hash = "de2e449e1257069f5b9570c66c52e30767b498c5722971a9f75a057794114d03"
 metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "c029d9c7873a6f072332e97d54422efa438bc8ae81d53bd1c078a6dd1644f0ce"
+hash = "ed40997521fc43250912c52dbcf791bd8c51c01285ec65de65a38423a75736b8"
 metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "fb72a70cb53c63f1da4520c25c8a7d806cc1c733e827016615623b65d751852d"
+hash = "d8561ff9c3bd2eeb7bb8121241f126c33725734719dcb4973bedeb97750260f8"
 metafile = true
 
 [[files]]
@@ -214,7 +214,7 @@ metafile = true
 
 [[files]]
 file = "mods/lithium.pw.toml"
-hash = "b44f3ab71e52f1aaae97cf8644f2316042de8b7777d6b6794567c8c7d220bd2b"
+hash = "bae28aaf888e212a4310264a51e585aa252051fcc2467c309670c7786b923ee5"
 metafile = true
 
 [[files]]
@@ -234,12 +234,12 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "3feb5af047a7aabdcbae76e59f0c6603c61ef093d19c44f6d3ad76b48272a6dc"
+hash = "72547d463aa30174e26606970fba857db91ff5704a169105efeaf09bb73f82c6"
 metafile = true
 
 [[files]]
 file = "mods/no-chat-restrictions.pw.toml"
-hash = "c31931e31508be2547b889254b8c4d1e4642b15fa39dc4894aad8ff6da3493ed"
+hash = "1d5c3b29cc902fd62b91a866c536b4d8111d0a1877641df42f6c2b08eb1dd5da"
 metafile = true
 
 [[files]]
@@ -254,7 +254,7 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "7ddded1570a6ed9ec5b9f0fa1dbce5e29896c4f00f9fa56efe09b7716bb6bf3d"
+hash = "161f4cb2ff5fb0fe58bf56d2afad29160916841689f63e63ff21c6eabef6f098"
 metafile = true
 
 [[files]]
@@ -264,7 +264,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-extra.pw.toml"
-hash = "0c4b6d09c057e17756244ecf46604684d97f5e0a2c53deb85f99d333b537a3a6"
+hash = "0b88d6e9ef3dba77e993ac99510253710c41024b887aece26967ccd921889e52"
 metafile = true
 
 [[files]]
@@ -344,5 +344,5 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
-hash = "75d1d2488a0c332a9a58af7e57f980a1b006c02b3a1c580fbd50443088e4eab0"
+hash = "5c17de8161b06a10dbd8e59645e7d7edfc583054009b5a787086d5f4fb1a77f1"
 metafile = true
