@@ -16,6 +16,29 @@ The versioning scheme is listed in the README.
 
 ## Unreleased - DATE
 
+## v14.1.1 - 2026-11-30
+
+Minecraft 26.3
+
+### Updated
+
+- Updated 15 mods
+  - \[EMF] Entity Model Features
+  - \[ETF] Entity Texture Features
+  - Carpet TIS Addition
+  - Chat Heads
+  - Cloth Config API
+  - Complementary Shaders - Reimagined
+  - Concurrent Chunk Management Engine (Fabric)
+  - Entity Culling
+  - Fabric API
+  - Lithium
+  - Mod Menu
+  - No Chat Restrictions
+  - Reese's Sodium Options
+  - Sodium
+  - Sodium Extra
+
 ## v14.1.0 - 2026-11-14
 
 Minecraft 26.3
