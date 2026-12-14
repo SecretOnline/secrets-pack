@@ -118,11 +118,6 @@ hash = "0be21258836c8fc4c9f357d1bcf3c5d8e2e4783be185f9d33c7519a082b53256"
 metafile = true
 
 [[files]]
-file = "mods/cicada.pw.toml"
-hash = "18dc6188ee3855de5eeab03c459f8095aad2cb7847a722c0da78e76bcc958a16"
-metafile = true
-
-[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "d1baa3277f105b145615790ea6c7f5ad57308a3c5480242dc4d25dfb33b6bfe9"
 metafile = true
@@ -300,11 +295,6 @@ metafile = true
 [[files]]
 file = "mods/unilib.pw.toml"
 hash = "d1115096e85c9477f55e2b50916fbcab2a51603946f3ed274fb70f5a8962c6f8"
-metafile = true
-
-[[files]]
-file = "mods/voxy.pw.toml"
-hash = "19ae82550e2d7e5a444bb3c5c49777ecf6dfd6334e286ad499ca17235587d2ed"
 metafile = true
 
 [[files]]
