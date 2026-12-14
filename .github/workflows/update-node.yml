@@ -12,4 +12,4 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-    uses: SecretOnline/minecraft-actions/.github/workflows/update-node.yml@de6df956581fb09911236d8b28b5532cce4fb140 # v2.7.1
+    uses: SecretOnline/minecraft-actions/.github/workflows/update-node.yml@07da70e0a1c75c22b6811652bf39c7bb57c4e194 # v2.8.0

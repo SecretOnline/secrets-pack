@@ -68,7 +68,7 @@ jobs:
           go-version: stable
 
       - name: Setup Packwiz
-        uses: SecretOnline/minecraft-actions/setup-packwiz@de6df956581fb09911236d8b28b5532cce4fb140 # v2.7.1
+        uses: SecretOnline/minecraft-actions/setup-packwiz@07da70e0a1c75c22b6811652bf39c7bb57c4e194 # v2.8.0
 
       - name: Setup Node
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
@@ -89,54 +89,51 @@ jobs:
 
       - name: Update pack
         id: update-pack
-        uses: SecretOnline/minecraft-actions/packwiz-update-pack@de6df956581fb09911236d8b28b5532cce4fb140 # v2.7.1
+        uses: SecretOnline/minecraft-actions/packwiz-update-pack@07da70e0a1c75c22b6811652bf39c7bb57c4e194 # v2.8.0
         with:
           working-directory: ${{ matrix.pack-directory.directory }}
 
-      - name: Check for mod conflicts
-        id: check-conflicts
+      - name: Fix mod conflicts
+        id: fix-conflicts
         if: steps.update-pack.outputs.has-update == 'true'
-        uses: SecretOnline/minecraft-actions/check-fabric-conflicts@de6df956581fb09911236d8b28b5532cce4fb140 # v2.7.1
+        uses: SecretOnline/minecraft-actions/packwiz-fix-fabric-conflicts@07da70e0a1c75c22b6811652bf39c7bb57c4e194 # v2.8.0
         with:
           working-directory: ${{ matrix.pack-directory.directory }}
           minecraft-version: ${{ steps.get-minecraft-version.outputs.value }}
           loader: fabric
 
-      - name: Install compatible versions
-        if: steps.check-conflicts.outputs.has-fixes == 'true'
-        uses: SecretOnline/minecraft-actions/packwiz-install-versions@de6df956581fb09911236d8b28b5532cce4fb140 # v2.7.1
-        with:
-          working-directory: ${{ matrix.pack-directory.directory }}
-          versions: ${{ steps.check-conflicts.outputs.fixes }}
-
-      - name: Revert mods with unresolved conflicts
-        if: steps.check-conflicts.outputs.has-unresolved == 'true'
-        env:
-          PACK_DIR: ${{ matrix.pack-directory.directory }}
-          UNRESOLVED: ${{ steps.check-conflicts.outputs.unresolved }}
-        run: |
-          jq -r '.[] | .file, .dependents[].file' <<< "$UNRESOLVED" | sort -u | while read -r file; do
-            if [ -n "$(git ls-tree --name-only HEAD -- "$file")" ]; then
-              git checkout HEAD -- "$file"
-            else
-              rm -f "$file"
-            fi
-          done
-          cd "$PACK_DIR" && packwiz refresh
-
       - name: Describe held-back mods
         id: conflict-note
-        if: steps.check-conflicts.outputs.has-fixes == 'true' || steps.check-conflicts.outputs.has-unresolved == 'true'
+        if: steps.fix-conflicts.outputs.has-changes == 'true' || steps.fix-conflicts.outputs.has-unresolved == 'true'
         env:
-          FIXES: ${{ steps.check-conflicts.outputs.fixes }}
-          UNRESOLVED: ${{ steps.check-conflicts.outputs.unresolved }}
+          HAS_CHANGES: ${{ steps.fix-conflicts.outputs.has-changes }}
+          HAS_UNRESOLVED: ${{ steps.fix-conflicts.outputs.has-unresolved }}
+          FIXES: ${{ steps.fix-conflicts.outputs.fixes }}
+          REVERTED: ${{ steps.fix-conflicts.outputs.reverted }}
+          UNRESOLVED: ${{ steps.fix-conflicts.outputs.unresolved }}
         run: |
           {
             echo "note<<EOF"
-            echo "> [!NOTE]"
-            echo "> Some mods were held back because the latest versions conflict with other mods:"
-            jq -r '.[] | "> - \(.name) was installed at the newest version compatible with the other mods."' <<< "$FIXES"
-            jq -r '.[] | "> - \(.name) and \([.dependents[].name] | join(", ")) were kept at their previous versions, as no version of \(.name) satisfies \([.dependents[] | "\(.name) (`\(.range)`)"] | join(", "))."' <<< "$UNRESOLVED"
+            if [ "$HAS_CHANGES" = "true" ]; then
+              echo "> [!NOTE]"
+              echo "> Some updates were held back because they conflict with other mods:"
+              jq -r '.[] | "> - \(.name) was installed at the newest version compatible with the other mods."' <<< "$FIXES"
+              jq -r '.[] | [.name, .file, .reason] | @tsv' <<< "$REVERTED" | while IFS=$'\t' read -r name file reason; do
+                if [ -f "$file" ]; then
+                  echo "> - $name was kept at its previous version, as $reason."
+                else
+                  echo "> - $name was not added, as $reason."
+                fi
+              done
+            fi
+            if [ "$HAS_UNRESOLVED" = "true" ]; then
+              if [ "$HAS_CHANGES" = "true" ]; then
+                echo
+              fi
+              echo "> [!WARNING]"
+              echo "> These conflicts were already in the previous version of the pack, so they were left as-is:"
+              jq -r '.[] | "> - No version of \(.name) works with \([.dependents[] | "\(.name) (\(.relation) `\(.range)`)"] | join(", "))."' <<< "$UNRESOLVED"
+            fi
             echo "EOF"
           } >> "$GITHUB_OUTPUT"
 
