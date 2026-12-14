@@ -38,7 +38,7 @@ jobs:
           cache: false
 
       - name: Setup Packwiz
-        uses: SecretOnline/minecraft-actions/setup-packwiz@832afafc6d7d6d65a0639c28e9fa43b50b169034 # v2.7.0
+        uses: SecretOnline/minecraft-actions/setup-packwiz@de6df956581fb09911236d8b28b5532cce4fb140 # v2.7.1
 
       - name: Setup Node
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
@@ -136,7 +136,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Post release to Discord
-        uses: SecretOnline/minecraft-actions/announce-discord@832afafc6d7d6d65a0639c28e9fa43b50b169034 # v2.7.0
+        uses: SecretOnline/minecraft-actions/announce-discord@de6df956581fb09911236d8b28b5532cce4fb140 # v2.7.1
         with:
           webhook-url: ${{ secrets.DISCORD_WEBHOOK_URL }}
           username: ${{ steps.deploy-info.outputs.pack-name }} Releases

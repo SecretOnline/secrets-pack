@@ -79,7 +79,7 @@ jobs:
           go-version: stable
 
       - name: Setup Packwiz
-        uses: SecretOnline/minecraft-actions/setup-packwiz@832afafc6d7d6d65a0639c28e9fa43b50b169034 # v2.7.0
+        uses: SecretOnline/minecraft-actions/setup-packwiz@de6df956581fb09911236d8b28b5532cce4fb140 # v2.7.1
 
       - name: Ensure Packwiz index is updated
         working-directory: ${{ matrix.build-matrix.directory }}
@@ -152,7 +152,7 @@ jobs:
 
       - name: Setup server
         if: matrix.test-matrix.server != 'false'
-        uses: SecretOnline/minecraft-actions/setup-mc-server@832afafc6d7d6d65a0639c28e9fa43b50b169034 # v2.7.0
+        uses: SecretOnline/minecraft-actions/setup-mc-server@de6df956581fb09911236d8b28b5532cce4fb140 # v2.7.1
         with:
           server-directory: server
           minecraft-version: ${{ steps.get-minecraft-version.outputs.minecraft-version }}
@@ -161,7 +161,7 @@ jobs:
 
       - name: Setup client
         if: matrix.test-matrix.client != 'false'
-        uses: SecretOnline/minecraft-actions/setup-mc-client@832afafc6d7d6d65a0639c28e9fa43b50b169034 # v2.7.0
+        uses: SecretOnline/minecraft-actions/setup-mc-client@de6df956581fb09911236d8b28b5532cce4fb140 # v2.7.1
         with:
           client-directory: client
           minecraft-version: ${{ steps.get-minecraft-version.outputs.minecraft-version }}
@@ -169,7 +169,7 @@ jobs:
 
       - name: Install modpack to server
         if: matrix.test-matrix.server == 'modded'
-        uses: SecretOnline/minecraft-actions/unpack-mrpack@832afafc6d7d6d65a0639c28e9fa43b50b169034 # v2.7.0
+        uses: SecretOnline/minecraft-actions/unpack-mrpack@de6df956581fb09911236d8b28b5532cce4fb140 # v2.7.1
         with:
           mrpack-file: secrets-pack.mrpack
           minecraft-directory: server
@@ -177,7 +177,7 @@ jobs:
 
       - name: Install modpack to client
         if: matrix.test-matrix.client == 'modded'
-        uses: SecretOnline/minecraft-actions/unpack-mrpack@832afafc6d7d6d65a0639c28e9fa43b50b169034 # v2.7.0
+        uses: SecretOnline/minecraft-actions/unpack-mrpack@de6df956581fb09911236d8b28b5532cce4fb140 # v2.7.1
         with:
           mrpack-file: secrets-pack.mrpack
           minecraft-directory: client
@@ -201,7 +201,7 @@ jobs:
       - name: Run server
         id: run-server
         if: matrix.test-matrix.server != 'false'
-        uses: SecretOnline/minecraft-actions/run-mc-server@832afafc6d7d6d65a0639c28e9fa43b50b169034 # v2.7.0
+        uses: SecretOnline/minecraft-actions/run-mc-server@de6df956581fb09911236d8b28b5532cce4fb140 # v2.7.1
         with:
           server-directory: server
           log-file: server/server.log
@@ -209,7 +209,7 @@ jobs:
       - name: Run client
         if: matrix.test-matrix.client != 'false'
         id: run-client
-        uses: SecretOnline/minecraft-actions/run-mc-client@832afafc6d7d6d65a0639c28e9fa43b50b169034 # v2.7.0
+        uses: SecretOnline/minecraft-actions/run-mc-client@de6df956581fb09911236d8b28b5532cce4fb140 # v2.7.1
         with:
           client-directory: client
           log-file: client/client.log
@@ -226,7 +226,7 @@ jobs:
       - name: Screenshot Minecraft client
         id: screenshot
         if: matrix.test-matrix.client != 'false'
-        uses: SecretOnline/minecraft-actions/screenshot-mc-client@832afafc6d7d6d65a0639c28e9fa43b50b169034 # v2.7.0
+        uses: SecretOnline/minecraft-actions/screenshot-mc-client@de6df956581fb09911236d8b28b5532cce4fb140 # v2.7.1
         with:
           display: ${{ steps.run-client.outputs.display }}
           xauthority: ${{ steps.run-client.outputs.xauthority }}

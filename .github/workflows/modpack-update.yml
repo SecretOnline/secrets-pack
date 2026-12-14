@@ -68,7 +68,7 @@ jobs:
           go-version: stable
 
       - name: Setup Packwiz
-        uses: SecretOnline/minecraft-actions/setup-packwiz@832afafc6d7d6d65a0639c28e9fa43b50b169034 # v2.7.0
+        uses: SecretOnline/minecraft-actions/setup-packwiz@de6df956581fb09911236d8b28b5532cce4fb140 # v2.7.1
 
       - name: Setup Node
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
@@ -89,14 +89,14 @@ jobs:
 
       - name: Update pack
         id: update-pack
-        uses: SecretOnline/minecraft-actions/packwiz-update-pack@832afafc6d7d6d65a0639c28e9fa43b50b169034 # v2.7.0
+        uses: SecretOnline/minecraft-actions/packwiz-update-pack@de6df956581fb09911236d8b28b5532cce4fb140 # v2.7.1
         with:
           working-directory: ${{ matrix.pack-directory.directory }}
 
       - name: Check for mod conflicts
         id: check-conflicts
         if: steps.update-pack.outputs.has-update == 'true'
-        uses: SecretOnline/minecraft-actions/check-fabric-conflicts@832afafc6d7d6d65a0639c28e9fa43b50b169034 # v2.7.0
+        uses: SecretOnline/minecraft-actions/check-fabric-conflicts@de6df956581fb09911236d8b28b5532cce4fb140 # v2.7.1
         with:
           working-directory: ${{ matrix.pack-directory.directory }}
           minecraft-version: ${{ steps.get-minecraft-version.outputs.value }}
@@ -104,7 +104,7 @@ jobs:
 
       - name: Install compatible versions
         if: steps.check-conflicts.outputs.has-fixes == 'true'
-        uses: SecretOnline/minecraft-actions/packwiz-install-versions@832afafc6d7d6d65a0639c28e9fa43b50b169034 # v2.7.0
+        uses: SecretOnline/minecraft-actions/packwiz-install-versions@de6df956581fb09911236d8b28b5532cce4fb140 # v2.7.1
         with:
           working-directory: ${{ matrix.pack-directory.directory }}
           versions: ${{ steps.check-conflicts.outputs.fixes }}
