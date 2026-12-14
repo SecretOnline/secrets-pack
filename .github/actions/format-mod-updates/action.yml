@@ -1,0 +1,21 @@
+name: Format mod updates
+description: Turn packwiz-update-pack's outputs into changelog and pull request text
+
+inputs:
+  updated-mods:
+    description: JSON array of { name, oldFile, newFile } from packwiz-update-pack
+    required: true
+  loader-update:
+    description: JSON { name, version } from packwiz-update-pack, or empty if the loader wasn't updated
+    required: false
+    default: ""
+
+outputs:
+  changelog-body:
+    description: Text to include in the changelog
+  pr-body:
+    description: Text to include in the pull request body
+
+runs:
+  using: "node20"
+  main: "index.js"

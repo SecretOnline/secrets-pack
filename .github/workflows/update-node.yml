@@ -2,7 +2,6 @@ name: Node auto-update
 
 on:
   schedule:
-    # First day of the month.
     - cron: "0 6 1 * *"
   workflow_dispatch:
 
@@ -10,53 +9,7 @@ permissions: {}
 
 jobs:
   update-node:
-    runs-on: ubuntu-latest
     permissions:
       contents: write
       pull-requests: write
-    steps:
-      - uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
-        with:
-          egress-policy: audit
-
-      - name: Checkout repository
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-
-      - name: Get latest stable
-        id: node-version
-        run: |
-          latest=$(curl -s https://nodejs.org/dist/index.json | jq -r 'map(select(.lts))[0].version' | sed 's/v//')
-          major=$(echo "$latest" | cut -d. -f1)
-
-          echo "latest=$latest" >> $GITHUB_OUTPUT
-          echo "major=$major" >> $GITHUB_OUTPUT
-
-      - name: Update .node-version
-        env:
-          LATEST: ${{ steps.node-version.outputs.latest }}
-        run: echo "v${LATEST}" > .node-version
-
-      - name: Update @types/node package
-        if: hashFiles('tsconfig.json') != ''
-        env:
-          MAJOR: ${{ steps.node-version.outputs.major }}
-        # zizmor: ignore[adhoc-packages] This is intentional
-        run: npm install --save-dev @types/node@${MAJOR}
-
-      - name: Create Pull Request
-        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
-        with:
-          add-paths: |
-            .node-version
-            package.json
-            package-lock.json
-          commit-message: "[Auto] Update Node version"
-          branch: auto-update/schema
-          delete-branch: true
-          author: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>
-          committer: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>
-          title: "[Auto] Update script Node version"
-          body: |
-            Automatic update for the version of Node being used.
+    uses: SecretOnline/minecraft-actions/.github/workflows/update-node.yml@832afafc6d7d6d65a0639c28e9fa43b50b169034 # v2.7.0

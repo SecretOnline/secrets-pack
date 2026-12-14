@@ -3,14 +3,21 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "monthly"
+      interval: "weekly"
       timezone: "Pacific/Auckland"
     groups:
+      minecraft-actions:
+        patterns:
+          - "SecretOnline/*"
       all:
         patterns:
           - "*"
+        exclude-patterns:
+          - "SecretOnline/*"
     cooldown:
       default-days: 7
+      exclude:
+        - "SecretOnline/*"
   - package-ecosystem: "npm"
     directory: "/"
     schedule:
@@ -20,5 +27,8 @@ updates:
       all:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
     cooldown:
       default-days: 7

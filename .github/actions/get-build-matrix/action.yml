@@ -16,6 +16,10 @@ outputs:
     description: Whether there are tests to run
   test-modpack-matrix:
     description: Matrix of packs to test
+  has-updates:
+    description: Whether there are updates to do
+  update-modpack-mods-matrix:
+    description: Matrix of modpacks to update the mods of
 
 runs:
   using: "node20"
