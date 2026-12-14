@@ -1,0 +1,13 @@
+name = "Locator Heads"
+filename = "locator-heads-2.6.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/L4pt5egz/versions/Nsbs578u/locator-heads-2.6.0.jar"
+hash-format = "sha512"
+hash = "22520f5f93104882520cf445ee37f83b0842f10794a2a3f6c6434bf701d1b5ec061126d6ffdc57055869deb6983d557f42488979817358f2216823deaab8cb97"
+
+[update]
+[update.modrinth]
+mod-id = "L4pt5egz"
+version = "Nsbs578u"

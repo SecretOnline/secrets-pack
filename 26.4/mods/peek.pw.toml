@@ -1,0 +1,13 @@
+name = "Peek"
+filename = "peek-fabric-1.6.2+26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TnOXNf5e/versions/b0aL4V6L/peek-fabric-1.6.2%2B26.4.jar"
+hash-format = "sha512"
+hash = "ab6bfcaef170150ab7a5a2b8c436249b9a69e06c7306629438ab0d6a6a487f46c919e84139ebb73f68e656edaa74ee1ffb984c6a81c1848c8189fdbb3eaaf9a9"
+
+[update]
+[update.modrinth]
+mod-id = "TnOXNf5e"
+version = "b0aL4V6L"

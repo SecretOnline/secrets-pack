@@ -1,0 +1,13 @@
+name = "UniLib"
+filename = "UniLib-1.2.1+26.4-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/nT86WUER/versions/fUwq4pLx/UniLib-1.2.1%2B26.4-fabric.jar"
+hash-format = "sha512"
+hash = "e494327479314743d4305ca30a68037b1ad830bdd2c9cf129eb5098fbc902ddf9a1999eddc39ae8e9d8211993bb67dd44901b6d4084590741b2afaf4b9a201ae"
+
+[update]
+[update.modrinth]
+mod-id = "nT86WUER"
+version = "fUwq4pLx"

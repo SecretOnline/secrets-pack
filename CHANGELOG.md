@@ -16,6 +16,63 @@ The versioning scheme is listed in the README.
 
 ## Unreleased - DATE
 
+## v15.0.0 - 2026-12-14
+
+Minecraft 26.4
+
+### Added
+
+- Added and updated 42 mods
+  - \[EMF] Entity Model Features
+  - \[ETF] Entity Texture Features
+  - Accessible Step
+  - Carpet
+  - Carpet TIS Addition
+  - Chat Heads
+  - Cloth Config API
+  - Concurrent Chunk Management Engine (Fabric)
+  - CraftPresence
+  - DualBar
+  - Entity Culling
+  - Fabric API
+  - Falling Leaves
+  - ImmediatelyFast
+  - Iris Shaders
+  - Item Scroller
+  - Jade 🔍
+  - LambdaBetterGrass
+  - Litematica
+  - Lithium
+  - Locator Heads
+  - MaLiLib
+  - MiniHUD
+  - Mod Menu
+  - No Chat Restrictions
+  - Now Playing
+  - Peek
+  - Reese's Sodium Options
+  - Servux
+  - Sodium
+  - Sodium Extra
+  - spark
+  - Status Effect Bars
+  - Syncmatica
+  - TweakerMore
+  - Tweakeroo
+  - UniLib
+  - WorldEdit
+  - WorldEdit CUI
+  - Xaero's Minimap
+  - Xaero's World Map
+  - YetAnotherConfigLib
+- Added 5 mods from previous version of pack  
+  Note: may have some compatibility issues until they are updated to this version of Minecraft
+  - CICADA
+  - Continuity
+  - Hat List
+  - voxy
+  - Your Options Shall Be Respected (YOSBR)
+
 ## v14.1.1 - 2026-12-14
 
 Minecraft 26.3
