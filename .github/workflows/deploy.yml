@@ -143,5 +143,6 @@ jobs:
           avatar-url: ${{ steps.deploy-info.outputs.pack-icon-url }}
           thumbnail-url: ${{ steps.deploy-info.outputs.pack-icon-url }}
           message: ${{ steps.deploy-info.outputs.release-name }} has been released!
+          color: "#f3d082"
           buttons: Modrinth=https://modrinth.com/modpack/secrets-pack/version/v${{ inputs.version }}
           dry-run: ${{ !inputs.is-release }}
