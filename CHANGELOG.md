@@ -16,6 +16,40 @@ The versioning scheme is listed in the README.
 
 ## Unreleased - DATE
 
+## v14.1.1 - 2026-12-14
+
+Minecraft 26.3
+
+### Updated
+
+- Updated 26 mods
+  - \[EMF] Entity Model Features
+  - \[ETF] Entity Texture Features
+  - Carpet TIS Addition
+  - Chat Heads
+  - Cloth Config API
+  - Complementary Shaders - Reimagined
+  - Concurrent Chunk Management Engine (Fabric)
+  - Entity Culling
+  - Fabric API
+  - Fabric Language Kotlin
+  - Falling Leaves
+  - LambdaBetterGrass
+  - Litematica
+  - Lithium
+  - MaLiLib
+  - MiniHUD
+  - Mod Menu
+  - No Chat Restrictions
+  - Peek
+  - Servux
+  - spark
+  - TweakerMore
+  - Tweakeroo
+  - Xaero's Minimap
+  - Xaero's World Map
+  - YetAnotherConfigLib
+
 ## v14.1.0 - 2026-11-14
 
 Minecraft 26.3
