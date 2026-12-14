@@ -65,13 +65,17 @@ Minecraft 26.4
   - Xaero's Minimap
   - Xaero's World Map
   - YetAnotherConfigLib
-- Added 5 mods from previous version of pack  
+- Added 3 mods from previous version of pack
   Note: may have some compatibility issues until they are updated to this version of Minecraft
-  - CICADA
   - Continuity
   - Hat List
-  - voxy
   - Your Options Shall Be Respected (YOSBR)
+
+### Removed
+
+- Waiting for releases for 26.4
+  - CICADA
+  - voxy
 
 ## v14.1.1 - 2026-12-14
 
