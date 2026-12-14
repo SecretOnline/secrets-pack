@@ -1,0 +1,13 @@
+name = "Falling Leaves"
+filename = "fallingleaves-2.0.9+26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/WhbRG4iK/versions/mIFsev2F/fallingleaves-2.0.9%2B26.4.jar"
+hash-format = "sha512"
+hash = "171b361e19208efafca40a27746282efb0096eb6cd4e4a00f1c64fe51ac8b1a283756754207a42d23701b096b5479c2ebd01ca0599f3d7a3dd26303e6af09edc"
+
+[update]
+[update.modrinth]
+mod-id = "WhbRG4iK"
+version = "mIFsev2F"

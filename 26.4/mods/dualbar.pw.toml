@@ -1,0 +1,13 @@
+name = "DualBar"
+filename = "DualBar-1.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/IMch8an1/versions/Wq1XomCr/DualBar-1.2.jar"
+hash-format = "sha512"
+hash = "35ae06539e3abb6ffba9339272b826ae83ebb06ebc784c767d844d2d78e8a5a2ef1c2720a206bfb3ca51020079db1fc56c87e4cdc0b2c4bae5ed8346ba97623a"
+
+[update]
+[update.modrinth]
+mod-id = "IMch8an1"
+version = "Wq1XomCr"

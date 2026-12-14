@@ -1,0 +1,13 @@
+name = "Accessible Step"
+filename = "accessible-step-fabric-26.4-2.4.2+26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/z6d6n7ve/versions/pevrn6fy/accessible-step-fabric-26.4-2.4.2%2B26.4.jar"
+hash-format = "sha512"
+hash = "b849290143f25847771d201c8e0fd1a985964320700fae5446163f5bfc45c2d8b3a6751d2b9dcdef3dd07e338e01dca5bc50d62db3b7477a01caf52f33b4ea1b"
+
+[update]
+[update.modrinth]
+mod-id = "z6d6n7ve"
+version = "pevrn6fy"

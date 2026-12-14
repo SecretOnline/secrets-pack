@@ -71,6 +71,11 @@
       "directory": "26.3",
       "game-versions": "26.3",
       "should-run-workflows": true
+    },
+    "15": {
+      "directory": "26.4",
+      "game-versions": "26.4",
+      "should-run-workflows": true
     }
   }
 }

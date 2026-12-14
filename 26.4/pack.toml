@@ -1,0 +1,13 @@
+name = "secret's pack"
+author = "secret_online"
+version = "dev"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "8412b2dfadbcaaafe1278f883c5043b675b3a4a5b05fa16937ac67e5291cf1d5"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.4"
