@@ -16,6 +16,35 @@ The versioning scheme is listed in the README.
 
 ## Unreleased - DATE
 
+## v15.0.1 - 2026-12-23
+
+Minecraft 26.4
+
+### Updated
+
+- Updated 21 mods
+  - \[EMF] Entity Model Features
+  - \[ETF] Entity Texture Features
+  - Carpet
+  - Carpet TIS Addition
+  - Chat Heads
+  - Fabric API
+  - Iris Shaders
+  - Item Scroller
+  - Jade 🔍
+  - Litematica
+  - Lithium
+  - MaLiLib
+  - MiniHUD
+  - Mod Menu
+  - Now Playing
+  - Servux
+  - Syncmatica
+  - TweakerMore
+  - Tweakeroo
+  - Xaero's Minimap
+  - Xaero's World Map
+
 ## v15.0.0 - 2026-12-14
 
 Minecraft 26.4

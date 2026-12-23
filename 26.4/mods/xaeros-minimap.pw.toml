@@ -1,13 +1,13 @@
 name = "Xaero's Minimap"
-filename = "xaerominimap-fabric-26.4-26.6.3.jar"
+filename = "xaerominimap-fabric-26.4-26.6.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/1bokaNcj/versions/w99BTmsz/xaerominimap-fabric-26.4-26.6.3.jar"
+url = "https://cdn.modrinth.com/data/1bokaNcj/versions/RtnsXSIr/xaerominimap-fabric-26.4-26.6.4.jar"
 hash-format = "sha512"
-hash = "b18ec9edc4558bede4cfd1db2f1cd239208667d6deade865bd8685016f23a9a46e91e6a96de9cc9acffe237364d7327adbef8ba2445ae7f5217d4ef7d0f8ddf7"
+hash = "b1e70dd1cc21a1e23e593f7ba32eb6ee11c596b8b501f9341fad7c774c0e1590f51c429c599fb7c9cc3b051a88552a40e2a86cf81fac3eb7a8d8c6832cceaa65"
 
 [update]
 [update.modrinth]
 mod-id = "1bokaNcj"
-version = "w99BTmsz"
+version = "RtnsXSIr"

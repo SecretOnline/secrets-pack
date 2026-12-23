@@ -1,13 +1,13 @@
 name = "Now Playing"
-filename = "nowplaying-fabric-2.105.0+26.4.jar"
+filename = "nowplaying-fabric-2.106.0+26.4.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/eNF4Bfla/versions/dpgPNm5k/nowplaying-fabric-2.105.0%2B26.4.jar"
+url = "https://cdn.modrinth.com/data/eNF4Bfla/versions/tNS95uIS/nowplaying-fabric-2.106.0%2B26.4.1.jar"
 hash-format = "sha512"
-hash = "d5cb4c5bf59814ae7704cef187234dd86c3c96a4565bca46c6e94fad542386a2589ea76716c4a6ca6873416ac2d3c22ef4880d046446b43fffdd178eea2ffe2b"
+hash = "721662cf706bc3a5fb5c486d340b3b803466cd667f12f6866620a87ae9e372c10f925afcbdc6a9269261d084b0fa6d6e69c8d39d7a2b7d4576684f1319ecd903"
 
 [update]
 [update.modrinth]
 mod-id = "eNF4Bfla"
-version = "dpgPNm5k"
+version = "tNS95uIS"
