@@ -104,7 +104,7 @@ metafile = true
 
 [[files]]
 file = "mods/carpet-tis-addition.pw.toml"
-hash = "f43a3c98226f7cde4998abc60ccabbd3db8ff40cd80fc9fef018a5f68299315e"
+hash = "267b3010720bc10279b66f844c40733eb220c7a7c2f94ae362f2438e12f8e39f"
 metafile = true
 
 [[files]]
@@ -119,7 +119,7 @@ metafile = true
 
 [[files]]
 file = "mods/cicada.pw.toml"
-hash = "18dc6188ee3855de5eeab03c459f8095aad2cb7847a722c0da78e76bcc958a16"
+hash = "50aabbcc20564b933dc73cfc1d7dcf532214a65be4220341413125e1b8ad3e8e"
 metafile = true
 
 [[files]]
@@ -144,7 +144,7 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "496a3957e7b14c2feb8baf83af640836874305312bfdb3baaa12f656065b7532"
+hash = "c35560ec8bb51284d6cacfae6386c2d0386c3f704d7a5caa03684dab605ee3a7"
 metafile = true
 
 [[files]]
@@ -154,12 +154,12 @@ metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "7cc96803724c8b34bf026d768a6dde18d5bd2eeaf23d261a2c4a535544263b31"
+hash = "abfe422c280e5d6a9f29720da995b835fd5605f07f15a597b61fd839ba70859b"
 metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "885cef171cd554df294b04f3076575912e2e13724e0cc25f2b914240e1198a33"
+hash = "bcc2fee71fdfe0d65c32796092ad7874d2cec86583a2e69f9785a17ca0df9765"
 metafile = true
 
 [[files]]
@@ -184,7 +184,7 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "a7f6a1543f41198911a8b1e5e059fa0c8003365ebd6c2314e2dfa0806aff300a"
+hash = "640dda7b799a6ac12a7c78878faf1cfcaa5c8bd1bff5135a245c1bb1a968ca44"
 metafile = true
 
 [[files]]
@@ -289,7 +289,7 @@ metafile = true
 
 [[files]]
 file = "mods/tweakermore.pw.toml"
-hash = "c60a0f9b76d2164df0de97623954f07bef0a0721160a74ea8f7e58b5b67c38d6"
+hash = "4305886ba6d10cb19dd32ba39574cd8667b9ceaa167d1bbb5f78cab14e59220d"
 metafile = true
 
 [[files]]

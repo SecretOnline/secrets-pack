@@ -77,6 +77,21 @@ Minecraft 26.4
   - CICADA
   - voxy
 
+## v14.1.2 - 2026-12-23
+
+Minecraft 26.3
+
+### Updated
+
+- Updated 7 mods
+  - \[EMF] Entity Model Features
+  - \[ETF] Entity Texture Features
+  - Carpet TIS Addition
+  - CICADA
+  - Fabric API
+  - ImmediatelyFast
+  - TweakerMore
+
 ## v14.1.1 - 2026-12-14
 
 Minecraft 26.3
