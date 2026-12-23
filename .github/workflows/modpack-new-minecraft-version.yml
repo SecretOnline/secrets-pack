@@ -32,7 +32,7 @@ jobs:
           go-version: stable
 
       - name: Setup Packwiz
-        uses: SecretOnline/minecraft-actions/setup-packwiz@07da70e0a1c75c22b6811652bf39c7bb57c4e194 # v2.8.0
+        uses: SecretOnline/minecraft-actions/setup-packwiz@5f3532d566e7e09466c12f144f9eae9f5616bfdf # v2.10.1
 
       - name: Setup Node
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
