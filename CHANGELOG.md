@@ -106,6 +106,21 @@ Minecraft 26.4
   - CICADA
   - voxy
 
+## v14.1.3 - 2026-12-28
+
+Minecraft 26.3
+
+### Updated
+
+- Updated 7 mods
+  - Chat Heads
+  - Concurrent Chunk Management Engine (Fabric)
+  - Item Scroller
+  - Litematica
+  - MaLiLib
+  - MiniHUD
+  - Tweakeroo
+
 ## v14.1.2 - 2026-12-23
 
 Minecraft 26.3
