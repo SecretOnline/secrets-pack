@@ -1,13 +1,13 @@
 name = "Chat Heads"
-filename = "chat_heads-1.3.5-fabric-26.4.jar"
+filename = "chat_heads-1.3.7-fabric-26.4.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/m4bPmUZV/chat_heads-1.3.5-fabric-26.4.jar"
+url = "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/sueTpSGC/chat_heads-1.3.7-fabric-26.4.jar"
 hash-format = "sha512"
-hash = "5c49dda65b2dcee885fa3dd938ff9008a3ff6fa1a237f9c84f1ed7967e612a6941b1f56f386c638619d09ff1e0cfc27e562c1729d00f118500008855bf092fa3"
+hash = "5a5f69d46f1a660e8b3b13e78bd6c2213de03ea4b338b071686495ec581da9aff6a21da6985c9e6f691bd88e52fa65a362023ea5a9abf4e22f4f39e84ef68ccc"
 
 [update]
 [update.modrinth]
 mod-id = "Wb5oqrBJ"
-version = "m4bPmUZV"
+version = "sueTpSGC"
