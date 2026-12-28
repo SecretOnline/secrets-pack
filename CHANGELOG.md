@@ -16,6 +16,23 @@ The versioning scheme is listed in the README.
 
 ## Unreleased - DATE
 
+## v15.0.2 - 2026-12-28
+
+Minecraft 26.4
+
+### Updated
+
+- Updated 9 mods
+  - Chat Heads
+  - Falling Leaves
+  - ImmediatelyFast
+  - Item Scroller
+  - Litematica
+  - MaLiLib
+  - MiniHUD
+  - spark
+  - Tweakeroo
+
 ## v15.0.1 - 2026-12-23
 
 Minecraft 26.4

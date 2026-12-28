@@ -1,13 +1,13 @@
 name = "Falling Leaves"
-filename = "fallingleaves-2.0.9+26.4.jar"
+filename = "fallingleaves-2.0.10+26.4.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/WhbRG4iK/versions/mIFsev2F/fallingleaves-2.0.9%2B26.4.jar"
+url = "https://cdn.modrinth.com/data/WhbRG4iK/versions/afeXnU8G/fallingleaves-2.0.10%2B26.4.jar"
 hash-format = "sha512"
-hash = "171b361e19208efafca40a27746282efb0096eb6cd4e4a00f1c64fe51ac8b1a283756754207a42d23701b096b5479c2ebd01ca0599f3d7a3dd26303e6af09edc"
+hash = "f1d794c6f133c92ea0e222ec0f45cba5e0026a2a181888668e07c984f364653eae8fd65364874a7569a07c5b4a04e8f94201d627da26c88a0adaa8f74dd1067a"
 
 [update]
 [update.modrinth]
 mod-id = "WhbRG4iK"
-version = "mIFsev2F"
+version = "afeXnU8G"
